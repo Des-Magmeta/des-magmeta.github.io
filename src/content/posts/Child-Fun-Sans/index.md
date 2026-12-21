@@ -1,18 +1,24 @@
 ---
 title: 「游趣体」字体项目介绍
 published: 2025-12-18
-pinned: false
+pinned: true
+updated: 2026-12-21
 description: "一款开源简体中文字体，基于 Fontworks（今 Monotype 株式会社）的 Stick 衍生。"
 image: "./cover.jpg"
 tags: ["SIL OFL 1.1", "开源", "字体", "设计"]
 category: 字体专栏
 draft: false
 ---
+:::NOTE[文章更新]
+本文已于 2026 年 12 月 21 日更新。
+:::
 
 游趣体因笔形像笔杆一样以直线设计，而被视为一款既可爱调皮，亦有田园写意风格的字体，本人基于 Fontworks 出品的日文字体 [Stick](https://github.com/fontworks-fonts/Stick) 增补、调整字形，并编辑、适当增加 OpenType 特性，以满足简体中文的使用需求。
 
 下文摘编自原项目介绍，各位用户可通过下方链接了解此系列字体：
 ::github{repo="Des-Magmeta/ChildFunSans"}
+::github{repo="Des-Magmeta/ChildFunSans-TC"}
+
 ## 字体预览  
 ![](https://raw.githubusercontent.com/Des-Magmeta/ChildFunSans/main/Images/ChildFunSans_Long.png)  
 
@@ -24,35 +30,34 @@ draft: false
  - [x] [GB/T 2312-1980](https://github.com/NightFurySL2001/cjktables/blob/master/china/encoding/gb_t_2312.txt) 汉字部分 6763 字； 
  - [x] [通用规范汉字表](https://github.com/NightFurySL2001/cjktables/blob/master/china/standard/tongyong_guifan.txt) 8105 字； 
  - [x] [现代汉语通用字表](https://github.com/NightFurySL2001/cjktables/blob/master/china/standard/xiandai_tongyong.txt) 7000 字； 
- - [ ] 按需添加一些表外字，参照[「霞鹜开源字体外字初步整理一览表」第一部分](https://github.com/lxgw/ext-characters/blob/main/tables/ext_characters_table_1.md)。 
+ - [x] 按需添加一些表外字，参照[「霞鹜开源字体外字初步整理一览表」第一部分](https://github.com/lxgw/ext-characters/blob/main/tables/ext_characters_table_1.md)。 
 
  ① 包括《义务教育语文课程常用字表》、GB/T 2312-1980、《现代汉语通用字表》《通用规范汉字表》。  
  ② 部分字形差异视为设计特性，不做修改，如「厶」「幺」「亥」等字。
 
-### 繁体部分  
-> 该部分将在简体部分补字计划完成后进行，届时将开设繁体中文版，并与之同步进行。 
->  
-> 在繁体版项目发布初版之前，补字计划列表可能随时发生变动，届时以实际支持情况为准。
+### 繁体部分
 
- - [ ] [GB/T 12345-1990](https://github.com/NightFurySL2001/cjktables/blob/master/china/encoding/gb_t_12345.txt)（[原文](https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90394D2B4115D9291C825A7651AEFE4B)）6866 个汉字； 
- - [ ] 台湾地区[「常用国字标准字体表」](https://github.com/NightFurySL2001/cjktables/blob/master/taiwan/standard/edu_standard_1.txt)4808 个繁体常用汉字； 
+ - [x] [GB/T 12345-1990](https://github.com/NightFurySL2001/cjktables/blob/master/china/encoding/gb_t_12345.txt)（[原文](https://openstd.samr.gov.cn/bzgk/gb/newGbInfo?hcno=90394D2B4115D9291C825A7651AEFE4B)）6866 个汉字； 
+ - [x] 台湾地区[「常用国字标准字体表」](https://github.com/NightFurySL2001/cjktables/blob/master/taiwan/standard/edu_standard_1.txt)4808 个繁体常用汉字；
+ - [x] [BIG5 一级（常用）汉字](https://github.com/NightFurySL2001/cjktables/blob/master/taiwan/encoding/big5-1.txt) 5401 个； 
  - [ ] [「JF 当务字集」](https://github.com/justfont/jf7000)基本包所含汉字； 
  - [ ] 香港地区[「常用字字形表」](https://github.com/NightFurySL2001/cjktables/blob/master/hong_kong/hk-changyong.txt) 常用汉字及部分异体字； 
- - [ ] [BIG5 一级（常用）汉字](https://github.com/NightFurySL2001/cjktables/blob/master/taiwan/encoding/big5-1.txt) 5401 个； 
  - [ ] [《通用规范汉字表》](https://zi.tools/?secondary=character_set&set=G%E9%80%9A%E8%A7%84)附件「规范字与繁体字、异体字对照表」中的繁体字列（一、二、三级）。
+       
+ 后续版本将跟进繁体版更新，此时增加的字形将与繁体版大致相同。
 
 ## 注意事项
  1. 本人并不是专业的设计师，并未考虑设计美感，所以看起来可能略丑，补进去的字与原版可能略有违和感，且在新补字符中部分字的轮廓曲线会有毛刺。此外由于时间仓促，并没有多余的时间细修，部分字的部件拼接会很生硬。如有字形优化建议，请在 [Issue #1](https://github.com/Des-Magmeta/ChildFunSans/issues/1) 提出。如需请求添加目标范围以外的字符，请在 [Issue #2](https://github.com/Des-Magmeta/ChildFunSans/issues/2) 提出，不要另开议题，以便于整理。 （以上两个议题均已加上 long term 标签，且均已在 Issues 页面置顶。）  
  2. ~~在补齐 GB/T 2312 前，此字体将出现一定的缺字可能。在不介意字体回退的情况下，如需支持缺字字符，请移步[「游趣体融合」](https://github.com/Des-Magmeta/ChildFunSans-Fusion)。~~ 此项目 0.400 版本已补齐 GB/T 2312，「游趣体融合」已永久停更并归档处理。  
- 3. 自 0.300 版本起，「游趣体」支持 Unicode 变体序列（Unicode Variation Sequences, UVS），用于弯引号`“‘’”`宽度和全角标点符号`，．、。：；！？`位置的选择，支持变体序列的字符和所搭配的选择符详见[「游趣体」变体序列一览表](./Docs/Feature_UVS.md)。**WPS Office、PowerPoint (Microsoft 365) 软件不支持此特性**，使用时需留意。 
- 4. 部分软件（如 PowerPoint 365）中，使用该字体可能会出现竖排文本显示异常的问题（如弯引号不能正确显示）。关于此问题，详见 [Issue #3](https://github.com/Des-Magmeta/ChildFunSans/issues/3)。
- 5. 自 0.310 版起，「游趣体」项目在同一版本中同时发布完整版和简体版，除收录汉字数量上的差异外，部分符号的字形存在一定差异。差异字符详见[文件内容差异一览](./Docs/Chars_Difference.md)。
- 6. 为精简字体文件大小，考虑到部分 OpenType 特性推出后使用情况较少或极难调用，0.800 版本删除了曾于 0.600 版短暂出现的楔形标点`ss06`特性，与宣传图中有所出入。如需使用此特性，请使用 0.600 版本的字体文件。
+ 3. 自 0.300 版本起，「游趣体」支持 Unicode 变体序列（Unicode Variation Sequences, UVS），用于弯引号`“‘’”`宽度和全角标点符号`，．、。：；！？`位置的选择，支持变体序列的字符和所搭配的选择符详见[「游趣体」变体序列一览表](./Docs/Feature_UVS.md)。**WPS Office、PowerPoint (Microsoft 365) 软件不支持此特性**，使用时需留意。
+ 4. 自 1.310 版本起，该项目提供等宽版本，用于部分无法正常使用比例宽度或有明确对齐需求的场合（如 Console）。另有适用于编程显示的 Code 版[「游趣体 Code / Child Fun Sans Code」](https://github.com/Des-Magmeta/ChildFunSans-Code)。
+ 5. 部分软件（如 PowerPoint 365）中，使用该字体可能会出现竖排文本显示异常的问题（如弯引号不能正确显示）。关于此问题，详见 [Issue #3](https://github.com/Des-Magmeta/ChildFunSans/issues/3)。
+ 6. 自 1.000 版本起，简体版停止更新，后续版本仅包含完整版，但此前版本中完整版与简体版的差异字符仍可通过`salt`调用，差异字符详见[文件内容差异一览](./Docs/Chars_Difference.md)。
 
 ## 协助完善 
   「游趣体」仍是一款完成度不算高的字体，诸多地方仍然存在瑕疵。欢迎更多志同道合的朋友在此基础上完善这款字体，您可以通过以下方式与本人联系。  
  - **Email:** des-magmeta@163.com；1265318015@qq.com 
- - **哔哩哔哩：**[仲代 Magmeta](https://space.bilibili.com/3546981905467779)
+ - **哔哩哔哩：**[仲代骆驼 Magmeta](https://space.bilibili.com/3546981905467779)
 
 ## 授权信息 
  本字体是基于 SIL Open Font License 1.1 改造的 FONTWORKS 开发并发布的 [Stick](https://github.com/fontworks-fonts/Stick) 开源项目。

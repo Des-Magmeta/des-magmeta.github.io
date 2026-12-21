@@ -1,11 +1,12 @@
 ---
 title: 【视频稿】【EP0】以开源字体爱好者之名：我严正奉劝你们，开源不是你们为所欲为的免死金牌
 published: 2026-08-22
+updated: 2026-12-21
 pinned: false
 image: "./cover_zh-hans.jpg"
 lang: zh-CN
 description: "本文为《以开源字体爱好者之名》的视频稿版本，在原专栏基础上进行一些调整和删改。更多内容详见原文。"
-tags: ["字之证", "字体", "版权", "开源", "美化圈", "协议"]
+tags: ["字之证", "字体", "版权", "开源", "美化圈", "OFL", "协议"]
 category: 字之证
 draft: false
 ---

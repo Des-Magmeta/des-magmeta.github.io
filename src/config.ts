@@ -193,16 +193,16 @@ export const siteConfig: SiteConfig = {
 			// 指定为英文字体则无论字体包含多大范围，都只会保留 ASCII 字符子集
 			fontFamily: "Mona Sans",
 			fontWeight: "400",
-			localFonts: ["MonaSans-Regular.ttf"],
+			localFonts: ["MonaSansVF.woff2"],
 			enableCompress: true, // 启用字体子集优化，减少字体文件大小
 		},
-		cjkFont: {
+		/*cjkFont: {
 			// 中日韩字体 - 作为回退字体
 			fontFamily: "MiSans",
 			fontWeight: "400",
 			localFonts: ["MiSans-Regular.ttf"],
 			enableCompress: true, // 启用字体子集优化，减少字体文件大小
-		},
+		},*/
 	},
 	showLastModified: true, // 控制“上次编辑”卡片显示的开关
 };

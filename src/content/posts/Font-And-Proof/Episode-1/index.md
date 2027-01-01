@@ -1,6 +1,6 @@
 ---
 title: 【EP1】我们为何如此痛恨字体倒卖：扪心自问，这脏钱你赚着心安吗
-published: 2026-12-21
+published: 2027-01-01
 pinned: false
 image: "./cover_zh-hans.jpg"
 lang: zh-CN
